@@ -2,6 +2,7 @@
   "name": "notes-app",
   "version": "1.0.0",
   "main": "main.js",
+  "homepage": "https://github.com/asacioue/notes-apiii",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start-dev": "webpack serve --open",
